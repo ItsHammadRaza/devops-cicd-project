@@ -7,7 +7,7 @@ def test_home_page():
     response = client.get("/")
 
     assert response.status_code == 200
-    assert b"My DevOps CI/CD Project" in response.data
+    assert b"Welcome to My DevOps Project!" in response.data
 
 
 def test_health_endpoint():
